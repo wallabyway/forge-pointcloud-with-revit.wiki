@@ -1,5 +1,5 @@
 # Intro
-Combining a recap-pro scan and Revit model.  Project is from 'University of Roma'
+Historical Preservation site, combining a recap-pro scan and Revit model.  Run by 'University of Roma'
 
 ### Google maps:
 https://www.google.com/maps/place/Isma/@41.8926402,12.4883562,49a,35y,73.76h,56.68t/data=!3m1!1e3!4m8!1m2!2m1!1spalazzo+silvestri+rivaldi+-+22+luglio!3m4!1s0x132f6050061bb02d:0x4ad5c72a3692933!8m2!3d41.8927688!4d12.4893375
