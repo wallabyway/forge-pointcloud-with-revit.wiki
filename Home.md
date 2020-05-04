@@ -2,6 +2,7 @@
 
 ## Manually (using Recap Pro)
 
+**Steps**
 1. Load in .RCP file into Recap Pro
 2. Export PTX file
 3. Run commandline ...
