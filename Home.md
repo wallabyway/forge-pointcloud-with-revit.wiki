@@ -4,8 +4,8 @@
 
 **Steps**
 1. Load in .RCP file into Recap Pro
-2. Export PTX file
-3. Run commandline ...
+2. Click `Export` and export to test.pts file format
+3. Run the following commandline ...
 
 ```
 C:\PotreeConverter_1.7PRE_2019.11.10_windows_x64>PotreeConverter.exe test.pts -l 2 -o output7 -p output-potree
