@@ -1,6 +1,6 @@
-# Conversion Process
+# Converting RCP to Potree
 
-## Manually Converting RCP to Potree
+## Manually (using Recap Pro)
 
 1. Load in .RCP file into Recap Pro
 2. Export PTX file
@@ -68,3 +68,6 @@ conversion finished
 duration: 66.661s
 ```
 
+## Automatically (using Recap SDK)
+
+TBA
