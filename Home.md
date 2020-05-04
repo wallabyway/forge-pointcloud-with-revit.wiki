@@ -16,6 +16,11 @@ C:\PotreeConverter_1.7PRE_2019.11.10_windows_x64>PotreeConverter.exe test.pts -l
 6. Make the Potree extension load your cloud.js file
  
 
+### Notes
+
+- I can export out LAZ format (which shows good compression), but the potree v1.8 format isn't compatible with potree viewer (v1.7), the RBGA attributes are not there, and no points are rendered, yet the laz files are loading in the network console.
+ 
+
 ### Reference info:
 
 ```
