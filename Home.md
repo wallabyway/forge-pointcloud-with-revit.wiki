@@ -74,6 +74,6 @@ conversion finished
 duration: 66.661s
 ```
 
-## Automatically (using Recap SDK)
+## Automatically (using [Recap SDK](https://www.dropbox.com/s/zzj6ofzem0etxep/ReCapSDK_v21.0.0.zip?dl=0))
 
 TBA
