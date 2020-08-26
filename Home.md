@@ -1,5 +1,20 @@
 # Converting RCP to Potree
 
+## Automated Pipeline
+
+combining  [Recap SDK](https://www.dropbox.com/s/zzj6ofzem0etxep/ReCapSDK_v21.0.0.zip?dl=0)
+with [PotreeConverter.exe](https://github.com/potree/PotreeConverter/releases/tag/1.7)
+into a single converter, like this diagram:
+
+> Code goes here: (any volunteers?) ;-)
+
+![recap-sdk-potree](https://user-images.githubusercontent.com/440241/91340622-29728f00-e78d-11ea-9857-96e4b70ccf1a.jpg)
+
+
+
+
+
+
 ## Manually (using Recap Pro)
 
 **Steps**
@@ -74,6 +89,3 @@ conversion finished
 duration: 66.661s
 ```
 
-## Automatically (using [Recap SDK](https://www.dropbox.com/s/zzj6ofzem0etxep/ReCapSDK_v21.0.0.zip?dl=0))
-
-TBA
